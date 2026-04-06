@@ -55,3 +55,13 @@ Or if the project already exists locally:
 
 - Git identity settings can be the same on every PC.
 - SSH keys are created per PC. Each PC needs its own SSH key added to GitHub, unless you securely copy an existing key pair.
+
+## Cross-PC continuity note
+
+To preserve project context across multiple PCs, repository files were added for handoff and memory:
+
+- `PROJECT_CONTEXT.md`
+- `NEXT_STEPS.md`
+- `SESSION_LOG.md`
+
+These files should be read after cloning or pulling on another PC so work can resume without relying on chat memory.
